@@ -1,0 +1,54 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets and environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Data
+data/raw/*
+data/processed/*
+data/synthetic/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/synthetic/.gitkeep
+
+# Logs and generated files
+logs/*
+*.log
+coverage.xml
+htmlcov/
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local review backups
+backend_review_before_fixes_*/
+backup_hindsight_sync_*/
+
+# Backup archives
+*.zip
+
+# Temporary migration preview
+outcome_memory_migration_preview.sql
+
+*.bak
+
+*.bak
